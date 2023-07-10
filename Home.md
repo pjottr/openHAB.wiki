@@ -36,7 +36,7 @@ Activate/install SSH: <br>
 `sudo apt-get install -y apt-transport-https` <br> 
 `sudo apt-get install -y software-properties-common wget` <br> 
 `sudo wget -q -O /usr/share/keyrings/grafana.key https://apt.grafana.com/gpg.key` <br> 
-`eecho "deb [signed-by=/usr/share/keyrings/grafana.key] https://apt.grafana.com stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list` <br>
+`echo "deb [signed-by=/usr/share/keyrings/grafana.key] https://apt.grafana.com stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list` <br>
 `sudo apt-get update` <br>
 `sudo apt-get install grafana-enterprise` <br><br>
 
