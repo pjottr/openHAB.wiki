@@ -29,7 +29,21 @@ Activate/install SSH: <br>
 `sudo snap install openhab` <br> 
 
 # Install grafana
-https://grafana.com/docs/grafana/latest/setup-grafana/installation/debian/
+`sudo apt-get install -y apt-transport-https` <br> 
+`sudo apt-get install -y software-properties-common wget` <br> 
+`sudo wget -q -O /usr/share/keyrings/grafana.key https://apt.grafana.com/gpg.key` <br> 
+`eecho "deb [signed-by=/usr/share/keyrings/grafana.key] https://apt.grafana.com stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list` <br>
+`sudo apt-get update` <br>
+`sudo apt-get install grafana-enterprise` <br><br>
+
+`sudo systemctl daemon-reload` <br>
+`sudo systemctl start grafana-server` <br>
+`sudo systemctl status grafana-server` <br><br>
+
+`sudo systemctl enable grafana-server.service` <br>
+
+`` <br>
+
 
 # Install the Mosquitto Server
 `sudo apt install -y mosquitto` <br> 
