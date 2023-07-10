@@ -13,10 +13,11 @@ Activate/install SSH:
 `sudo systemctl status ssh`
 `sudo systemctl enable ssh`
 `sudo systemctl start ssh`
+`sudo apt install snapd`
 # Upgrade Ubuntu
 https://krystal.uk/blog/post/upgrading-ubuntu-20-04-to-22-04-lts-using-the-command-line
 
-
-Installation openHAB
+# Installation openHAB
+sudo snap install openhab
 
     
