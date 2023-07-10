@@ -20,4 +20,7 @@ https://krystal.uk/blog/post/upgrading-ubuntu-20-04-to-22-04-lts-using-the-comma
 # Installation openHAB
 sudo snap install openhab
 
+# Install grafana
+https://grafana.com/docs/grafana/latest/setup-grafana/installation/debian/
+
     
