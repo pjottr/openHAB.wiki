@@ -50,3 +50,6 @@ Activate/install SSH: <br>
 `http://<IP-To-Host>:3000  user:admin password:admin` <br>
 
     
+# Install InfluxDB
+`sudo apt-get update && sudo apt-get install influxdb`<br>
+`sudo service influxdb start`<br>
