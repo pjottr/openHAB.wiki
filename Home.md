@@ -9,7 +9,8 @@ Setup:
 Installing Ubuntu
 * Minimal Installation at 100GB disk.
 * * activate SSH:
-* * sudo apt install openssh-server
+`sudo apt install openssh-server`
+* * 
 * * sudo systemctl status ssh
 * * sudo systemctl enable ssh
 * * sudo systemctl start ssh
