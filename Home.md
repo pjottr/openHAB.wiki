@@ -28,6 +28,10 @@ Activate/install SSH: <br>
 # Installation openHAB
 `sudo snap install openhab` <br> 
 
+# Install the Mosquitto Server
+`sudo apt install -y mosquitto` <br> 
+`sudo systemctl status mosquitto` <br> 
+
 # Install grafana
 `sudo apt-get install -y apt-transport-https` <br> 
 `sudo apt-get install -y software-properties-common wget` <br> 
@@ -43,10 +47,5 @@ Activate/install SSH: <br>
 `sudo systemctl enable grafana-server.service` <br>
 
 `` <br>
-
-
-# Install the Mosquitto Server
-`sudo apt install -y mosquitto` <br> 
-`sudo systemctl status mosquitto` <br> 
 
     
