@@ -14,6 +14,7 @@ Activate/install SSH: <br>
 `sudo systemctl enable ssh` <br> 
 `sudo systemctl start ssh` <br> 
 `sudo apt autoremove` <br> 
+`sudo apt install locate`<br>
 `sudo apt install snapd` <br> 
 `sudo apt install net-tools` <br> 
 
@@ -40,12 +41,12 @@ Activate/install SSH: <br>
 `sudo apt-get update` <br>
 `sudo apt-get install grafana-enterprise` <br><br>
 
-`sudo systemctl daemon-reload` <br>
-`sudo systemctl start grafana-server` <br>
-`sudo systemctl status grafana-server` <br><br>
-
-`sudo systemctl enable grafana-server.service` <br>
-
 `` <br>
+
+`sudo /bin/systemctl daemon-reload` <br>
+`sudo /bin/systemctl enable grafana-server` <br>
+`sudo /bin/systemctl start grafana-server` <br>
+ <br>
+`http://<IP-To-Host>:3000  user:admin password:admin` <br>
 
     
