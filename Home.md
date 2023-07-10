@@ -13,9 +13,7 @@ Installing Ubuntu
 `sudo systemctl status ssh`
 `sudo systemctl enable ssh`
 `sudo systemctl start ssh`
-* * sudo systemctl status ssh
-* * sudo systemctl enable ssh
-* * sudo systemctl start ssh
+
 
 Installation openHAB
 
